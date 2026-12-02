@@ -1,0 +1,6 @@
+# UBCR configuration. Every feature is a module with its own on/off switch.
+modules:
+  distance:
+    # Sets each player's view and simulation distance from their own client render distance.
+    # Without it, Paper loads the full server view distance around every player.
+    enabled: true

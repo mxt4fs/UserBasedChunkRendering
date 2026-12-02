@@ -1,0 +1,6 @@
+name: UBCR
+version: '${version}'
+main: ubcr.UBCRPlugin
+api-version: '26.3'
+description: Modular server features in one jar. First module sets each player's view and simulation distance from their own client settings.
+authors: [mxt4fs]
