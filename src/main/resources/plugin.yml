@@ -1,0 +1,5 @@
+name: UBCR
+version: '${version}'
+main: ubcr.UBCRPlugin
+api-version: '26.3'
+authors: [mxt4fs]
